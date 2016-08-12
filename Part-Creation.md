@@ -1,7 +1,7 @@
 ## Editing an Existing Part
 Instead of creating a library component from scratch it is sometimes easier to start from one in the standard library and modify it. In this section we will see how to export a component to the USST library and modify it.
 
-From KiCad, start the Library Editor, for click the icon from Eeschema. click on the *Select working library* icon and choose the original library for device you want to edit. Click on *Load component to edit from the current lib* icon and import your base part.
+From KiCad, start the Library Editor, for click the icon from Eeschema. Click on the *Select working library* icon and choose the original library for device you want to edit. Click on *Load component to edit from the current lib* icon and import your base part.
 
 Next, click on the *Select working library* button again, and choose the USST library. Make your edits as you desire, including adding a link to the datasheet if appropriate!
 
